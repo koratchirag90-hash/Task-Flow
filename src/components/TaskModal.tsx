@@ -19,7 +19,7 @@ export default function TaskModal({ task, onClose }: TaskModalProps) {
   const [priority, setPriority] = useState<TaskPriority>(task?.priority || 'MEDIUM');
   const [status, setStatus] = useState<TaskStatus>(task?.status || 'BACKLOG');
   const [dueDate, setDueDate] = useState(task?.dueDate || '');
-console.log(dueDate)
+
   // To trigger close animation
   const [isOpen, setIsOpen] = useState(false);
 

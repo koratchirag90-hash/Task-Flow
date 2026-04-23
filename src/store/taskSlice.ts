@@ -12,7 +12,7 @@ const MOCK_TASKS: Task[] = [
     priority: 'HIGH',
     status: 'IN_PROGRESS',
     createdAt: new Date(Date.now() - 86400000 * 2).toISOString(),
-    dueDate: new Date(Date.now() + 86400000 * 5).toISOString(),
+    dueDate: "2026-10-21",
   },
   {
     id: '2',
@@ -22,7 +22,7 @@ const MOCK_TASKS: Task[] = [
     priority: 'HIGH',
     status: 'BACKLOG',
     createdAt: new Date(Date.now() - 86400000 * 5).toISOString(),
-    dueDate: new Date(Date.now() + 86400000 * 10).toISOString(),
+    dueDate: "2026-10-22",
   },
   {
     id: '3',
@@ -32,7 +32,7 @@ const MOCK_TASKS: Task[] = [
     priority: 'MEDIUM',
     status: 'IN_REVIEW',
     createdAt: new Date(Date.now() - 86400000 * 3).toISOString(),
-    dueDate: new Date(Date.now() + 86400000 * 2).toISOString(),
+    dueDate: "2026-10-25",
   },
   {
     id: '4',
@@ -51,7 +51,7 @@ const MOCK_TASKS: Task[] = [
     priority: 'LOW',
     status: 'DONE',
     createdAt: new Date(Date.now() - 86400000 * 7).toISOString(),
-    dueDate: new Date(Date.now() - 86400000 * 1).toISOString(),
+    dueDate: "2026-10-20",
   },
   {
     id: '6',
